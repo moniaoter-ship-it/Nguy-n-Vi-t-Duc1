@@ -62,6 +62,13 @@ INSERT INTO Payment (pay_id, ord_id, payment_date , payment_method, payment_stat
 ('4', '4', 'P004', '2025-06-04', 'Banking', 'Pending'),
 ('5', '5', 'P005', '2025-06-05', 'Credit Card', 'Paid')
 
+Cập nhật thông tin khách hàng. Hãy viết câu lệnh thay đổi số điện thoại của khách hàng có customer_id = 'C001' thành "0999888777".(5 điểm)
+Thay đổi kho hàng. Do sản phẩm có mã P003 đang bán chạy, hãy cập nhật stock_quantity tăng thêm 50 đơn vị và tăng product_price lên 10%.(5 điểm)
+Viết câu lệnh xóa tất cả các bản ghi trong bảng Payment có payment_status là "Pending" và phương thức thanh toán là "Banking".(5 điểm)
+Liệt kê danh sách sản phẩm gồm các cột: product_id, product_name, product_price thuộc danh mục 'Electronics' và có giá lớn hơn 10000. (5 điểm)
+Lấy thông tin customer_name, customer_email, customer_address của những khách hàng có họ là 'Nguyen'. (5 điểm)
+Hiển thị danh sách tất cả các đơn hàng gồm: order_id, order_date, total_amount. Kết quả sắp xếp theo total_amount giảm dần. (5 điểm)
+
 
 
 
